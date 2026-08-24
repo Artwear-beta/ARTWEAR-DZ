@@ -10,10 +10,8 @@
 </style>
 <script>
 (function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
-</script><link rel="stylesheet" href="css/responsive.css">  <link rel="stylesheet" href="icon-mode.css">
-<link rel="stylesheet" href="all-ui-icons-v24.css">
+</script><link rel="stylesheet" href="css/responsive.css">
 <link rel="stylesheet" href="search-theme-icons-v25.css">
-<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
 <script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
 <style id="artwear-i18n-boot-style">
 html[data-artwear-i18n-pending="1"] body{visibility:hidden}
@@ -148,11 +146,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
 function getOrderSuccessTexts(){const lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';try{const a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};const p=a.pagesI18n&&a.pagesI18n[lang]&&a.pagesI18n[lang].orderSuccess;if(p&&p.title)return p;}catch(e){}return lang==='ar'?{title:'تم تأكيد الطلب',orderNumber:'رقم طلبك هو {{orderId}}.',delivery:'التوصيل: {{delivery}} — {{price}}',contact:'سنتواصل معك على الرقم {{phone}}.',homeButton:'العودة إلى الرئيسية'}:{title:'COMMANDE CONFIRMÉE',orderNumber:'Votre numéro de commande est {{orderId}}.',delivery:'Livraison : {{delivery}} — {{price}}',contact:'Nous vous contacterons au {{phone}}.',homeButton:'RETOUR À L’ACCUEIL'};}
 document.getElementById('orderForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),customer=Object.fromEntries(f.entries()),opt=wilaya.selectedOptions[0],type=selectedType(),officeOpt=officeName.selectedOptions[0];if(!opt||!opt.value){alert('اختر الولاية');return;}if(type==='office'&&(!officeOpt||!officeOpt.value)){alert('اختر مكتب التوصيل');return;}const delivery={type,label:type==='home'?deliveryTexts.homeTitle:deliveryTexts.officeTitle,price:Number(type==='home'?opt.dataset.home:(officeOpt?.dataset.price||opt.dataset.office)),officeId:type==='office'?(officeOpt.value||''):'',officeName:type==='office'?(officeOpt.dataset.name||officeOpt.textContent||''):''};const btn=document.getElementById('submitOrder');btn.disabled=true;btn.textContent='ENVOI DE LA COMMANDE...';try{const order=await submitOrder(customer,delivery);localStorage.removeItem(CART_KEY);document.querySelector('.cart-checkout-layout').hidden=true;document.getElementById('orderSuccess').hidden=false;const success=getOrderSuccessTexts();const rep=(v,key)=>String(v||'').replaceAll('{{'+key+'}}',key==='orderId'?String(order.orderId):key==='delivery'?String(delivery.label):key==='price'?formatDA(delivery.price):String(customer.phone||''));document.getElementById('orderSuccess').innerHTML='<div class="success-icon">✓</div><h1>'+escapeHtml(success.title)+'</h1><p>'+escapeHtml(rep(success.orderNumber,'orderId'))+'</p><p>'+escapeHtml(rep(success.delivery,'delivery'))+'</p><p>'+escapeHtml(rep(success.contact,'phone'))+'</p><a class="btn btn-primary" href="index.html">'+escapeHtml(success.homeButton)+'</a>';}catch(err){alert('Erreur : '+err.message);btn.disabled=false;btn.textContent=checkoutTexts.submitButton;}};
 });
-</script>  <script src="icon-mode.js"></script>
-<script src="all-ui-icons-v24.js"></script>
+</script>
 <script src="search-theme-icons-v25.js"></script>
-<script src="theme-light-dark-icons-v27.js"></script>
-<script src="categories-management-v29.js"></script>
-<script src="commandes-status-filter-v39.js"></script>
 <script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
 </body></html>

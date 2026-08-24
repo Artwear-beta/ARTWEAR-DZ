@@ -9,10 +9,8 @@
 </style>
 <script>
 (function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
-</script><link rel="stylesheet" href="css/responsive.css">  <link rel="stylesheet" href="icon-mode.css">
-<link rel="stylesheet" href="all-ui-icons-v24.css">
+</script><link rel="stylesheet" href="css/responsive.css">
 <link rel="stylesheet" href="search-theme-icons-v25.css">
-<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
 <script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
 <style id="artwear-i18n-boot-style">
 html[data-artwear-i18n-pending="1"] body{visibility:hidden}
@@ -81,11 +79,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const zoomBox=document.querySelector('.main-product-image');const lightbox=document.getElementById('awImageLightbox');const lightboxImg=document.getElementById('awLightboxImage');const lightboxCaption=document.getElementById('awLightboxCaption');const closeLightbox=()=>{lightbox.classList.remove('is-open');lightbox.setAttribute('aria-hidden','true');document.body.classList.remove('aw-lightbox-open');};const openLightbox=()=>{const img=document.getElementById('mainProductImage');if(!img)return;lightboxImg.src=img.currentSrc||img.src;lightboxImg.alt=img.alt||p.name;lightboxCaption.textContent=img.alt||p.name;lightboxCaption.hidden=false;lightbox.classList.add('is-open');lightbox.setAttribute('aria-hidden','false');document.body.classList.add('aw-lightbox-open');};if(zoomBox){zoomBox.addEventListener('click',openLightbox);zoomBox.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLightbox();}});}document.getElementById('awImageLightboxClose')?.addEventListener('click',closeLightbox);lightbox?.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lightbox.classList.contains('is-open'))closeLightbox();});document.getElementById('minus').onclick=()=>{qty=Math.max(1,qty-1);document.getElementById('qty').textContent=qty;};document.getElementById('plus').onclick=()=>{qty++;document.getElementById('qty').textContent=qty;};document.getElementById('add').onclick=()=>{if(window.addToCart(p,size,qty)){const b=document.getElementById('add');b.textContent='✓ AJOUTÉ AU PANIER';location.href='panier.html';}};
   if(window.ArtwearAnalytics&&typeof ArtwearAnalytics.viewContent==='function')ArtwearAnalytics.viewContent(p);
 });
-</script>  <script src="icon-mode.js"></script>
-<script src="all-ui-icons-v24.js"></script>
+</script>
 <script src="search-theme-icons-v25.js"></script>
-<script src="theme-light-dark-icons-v27.js"></script>
-<script src="categories-management-v29.js"></script>
-<script src="commandes-status-filter-v39.js"></script>
 <script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
 </body></html>
