@@ -1,0 +1,19 @@
+:root.artwear-page-ready { opacity: 1; }
+html.artwear-page-enter body {
+  animation: artwearPageEnter .22s ease both;
+}
+html.artwear-page-leaving body {
+  animation: artwearPageLeave .18s ease both;
+}
+@keyframes artwearPageEnter {
+  from { opacity: .0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes artwearPageLeave {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.artwear-page-enter body,
+  html.artwear-page-leaving body { animation: none !important; }
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panier — ARTWEAR DZ</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/functional.css">
+  <style>
+.appearance-pending .site-header .logo{visibility:hidden}
+.site-header .logo{min-width:210px;min-height:48px;display:flex;align-items:center}
+.site-header .logo .store-logo-image{visibility:hidden;height:48px;width:auto;max-width:220px;object-fit:contain;display:block}
+.site-header .logo.logo-ready{visibility:visible}
+.site-header .logo.logo-ready .store-logo-image{visibility:visible}
+</style>
+<script>
+(function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
+</script><link rel="stylesheet" href="css/responsive.css">  <link rel="stylesheet" href="icon-mode.css">
+<link rel="stylesheet" href="all-ui-icons-v24.css">
+<link rel="stylesheet" href="search-theme-icons-v25.css">
+<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
+<script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
+<style id="artwear-i18n-boot-style">
+html[data-artwear-i18n-pending="1"] body{visibility:hidden}
+</style>
+<script>
+(function(){
+  try{
+    var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-artwear-i18n-pending','1');
+    setTimeout(function(){document.documentElement.removeAttribute('data-artwear-i18n-pending');},2500);
+  }catch(e){}
+})();
+</script>
+<style>html:not([data-topbar-ready="1"]) .topbar{visibility:hidden}</style>
+  <link rel="stylesheet" href="page-transition.css">
+</head>
+<body><header class="site-header"><div class="topbar"><span class="topbar-item" data-topbar-item="left">💳 Paiement à la livraison</span><span class="topbar-item" data-topbar-item="right">🚚 Livraison dans les 58 wilayas</span></div><script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');
+    var loc=a&&a.i18n&&a.i18n[lang];
+    var t=(loc&&loc.topbar)|| (a&&a.topbar)||null;
+    var left=t&&t.leftText; var right=t&&t.rightText;
+    var map=null;
+    try{var c=JSON.parse(localStorage.getItem('artwear-store-texts-cache-v2')||'{}');map=c&&c[lang]||null;}catch(e){}
+    if(!left && map) left=map['topbar.payment'];
+    if(!right && map) right=map['topbar.delivery'];
+    document.querySelectorAll('[data-topbar-item="left"]').forEach(function(el){if(left)el.textContent=left; if(t&&t.leftAlign)el.style.textAlign=t.leftAlign;});
+    document.querySelectorAll('[data-topbar-item="right"]').forEach(function(el){if(right)el.textContent=right; if(t&&t.rightAlign)el.style.textAlign=t.rightAlign;});
+    document.documentElement.setAttribute('data-topbar-ready','1');
+  }catch(e){}
+})();
+</script>
+<nav class="navbar container"><a class="logo" href="index.html" aria-label="ARTWEAR DZ"><img class="store-logo-image" alt="" decoding="async"></a>
+<div class="nav-links"><a href="index.html">ACCUEIL</a><a href="boutique.html">BOUTIQUE</a><a href="about.html">À PROPOS</a><a href="contact.html">CONTACT</a></div>
+<div class="nav-actions"><a href="panier.html"><span class="store-icon" data-store-icon="cart">🛒</span><span class="cart-count">0</span></a><button id="themeToggle" class="theme-toggle" data-store-icon="theme" aria-label="Changer de thème">☾</button></div></nav></header>
+<main class="container checkout-page cart-checkout-page">
+<div class="checkout-brand" aria-label="ARTWEAR DZ"><img class="store-logo-image" src="" alt="ARTWEAR DZ"></div>
+<div class="checkout-steps"><span class="active">✓ 1 Panier</span><span class="active">2 Livraison</span><span>3 Confirmation</span></div>
+<div class="checkout-layout cart-checkout-layout">
+<section class="cart-review">
+  <div class="cart-review-head"><p class="eyebrow">VOTRE COMMANDE</p><h1>RÉCAPITULATIF DE LA COMMANDE</h1></div>
+  <div id="cartItems"></div>
+  <div class="cart-review-totals">
+    <div><span>Sous-total</span><b id="cartSubtotal">0 DA</b></div>
+    <div><span>Livraison</span><b id="cartShipping">0 DA</b></div>
+    <hr><div class="total"><span>Total</span><b id="cartTotal">0 DA</b></div>
+  </div>
+</section>
+<form id="orderForm" class="order-form">
+  <h1 data-checkout-text="title">INFORMATIONS DE LIVRAISON</h1>
+  <p data-checkout-text="subtitle">Choisissez le mode de livraison puis remplissez vos informations.</p>
+  <label><span data-checkout-text="nameLabel">Nom et prénom</span><input name="name" required autocomplete="name"></label>
+  <label><span data-checkout-text="phoneLabel">Numéro de téléphone</span><input name="phone" required autocomplete="tel" inputmode="tel"></label>
+  <fieldset class="delivery-choice"><legend data-delivery-text="title">MODE DE LIVRAISON</legend>
+    <label class="delivery-option"><input type="radio" name="deliveryType" value="home" checked><span><span class="store-icon" data-delivery-icon="home">🏠</span> <b data-delivery-text="homeTitle">Livraison à domicile</b><small data-delivery-text="homeText">Votre adresse complète</small></span></label>
+    <label class="delivery-option"><input type="radio" name="deliveryType" value="office"><span><span class="store-icon" data-delivery-icon="office">🏢</span> <b data-delivery-text="officeTitle">Livraison au bureau</b><small data-delivery-text="officeText">Point / bureau de livraison</small></span></label>
+  </fieldset><script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var x=(a.i18n&&a.i18n[l]&&a.i18n[l].deliveryTexts)||a.deliveryTexts||{};var d={title:x.title|| (l==='ar'?'طريقة التوصيل':'MODE DE LIVRAISON'),homeTitle:x.homeTitle|| (l==='ar'?'التوصيل إلى المنزل':'Livraison à domicile'),homeText:x.homeText|| (l==='ar'?'عنوانك الكامل':'Votre adresse complète'),officeTitle:x.officeTitle|| (l==='ar'?'التوصيل إلى المكتب':'Livraison au bureau'),officeText:x.officeText|| (l==='ar'?'نقطة / مكتب التوصيل':'Point / bureau de livraison')};document.querySelectorAll('[data-delivery-text]').forEach(function(e){var k=e.getAttribute('data-delivery-text');if(d[k]!=null)e.textContent=d[k]});}catch(e){}})();</script>
+  <div class="two"><label><span data-checkout-text="wilayaLabel">Wilaya</span><select id="wilaya" name="wilaya" required><option value="" data-checkout-option="wilayaPlaceholder">Choisir</option></select></label><label><span data-checkout-text="communeLabel">Commune</span><select id="commune" name="commune" required><option value="" data-checkout-option="communePlaceholder">Choisir la commune</option></select></label></div>
+  <div id="officeField" hidden><label><span data-checkout-text="officeLabel">Bureau / point de livraison</span><select id="officeName" name="officeName"><option value="" data-checkout-option="officePlaceholder">Choisir le bureau</option></select></label><div id="officeDetails" class="office-details"></div></div>
+  <label id="addressField"><span data-checkout-text="addressLabel">Adresse complète</span><textarea name="address" required rows="4"></textarea></label>
+  <div class="payment-box"><h2 data-checkout-text="paymentTitle">PAIEMENT</h2><div><span class="store-icon" data-store-icon="payment">💳</span> <b data-checkout-text="paymentMethod">Paiement à la livraison</b><br><small data-checkout-text="paymentDescription">Vous payez à la réception de votre colis.</small></div></div>
+  <button type="submit" class="btn btn-primary full-btn" id="submitOrder">CONFIRMER LA COMMANDE</button>
+</form>
+</div>
+<div id="orderSuccess" class="success-panel" hidden></div>
+</main>
+<footer id="footer" class="footer"><div class="container footer-inner"><div><strong>ARTWEAR DZ</strong><p>Des t-shirts uniques pour les passionnés.</p></div><div><strong>BOUTIQUE</strong><a href="boutique.html">Tous les produits</a><a href="boutique.html?category=Anime">Anime</a><a href="boutique.html?category=Sport">Sport</a></div><div><strong>INFORMATIONS</strong><a href="about.html">À propos</a><a href="conditions.html">Conditions générales</a></div><div><strong>AIDE</strong><a href="comment-commander.html">Comment commander ?</a><a href="contact.html">Nous contacter</a></div></div><div class="container footer-bottom"><span>© 2026 ARTWEAR DZ. Tous droits réservés.</span><span class="footer-socials"><a href="#" data-social-link="facebook" aria-label="Facebook"><span class="store-icon" data-store-icon="facebook">f</span></a><a href="#" data-social-link="instagram" aria-label="Instagram"><span class="store-icon" data-store-icon="instagram">◎</span></a><a href="#" data-social-link="tiktok" aria-label="TikTok"><span class="store-icon" data-store-icon="tiktok">♪</span></a></span></div></footer>
+<script src="js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase.js"></script><script src="js/products.js"></script><script src="js/supabase-store.js"></script><script src="js/visitor-tracker.js"></script><script src="js/appearance.js"></script>
+<script src="js/utils.js"></script><script src="js/cart.js"></script><script src="js/checkout.js"></script><script src="js/theme.js"></script>
+<script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var cache=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};
+    var loc=(cache.i18n&&cache.i18n[lang])||{};
+    var t=loc.checkoutTexts||loc.checkout||cache.checkoutTexts||{};
+    var d=loc.deliveryTexts||cache.deliveryTexts||{};
+    var defs=lang==='ar'?{
+      title:'معلومات التوصيل',subtitle:'اختر طريقة التوصيل ثم املأ معلوماتك.',nameLabel:'الاسم واللقب',namePlaceholder:'مثال: محمد علي',phoneLabel:'رقم الهاتف',phonePlaceholder:'05 / 06 / 07 XX XX XX XX',wilayaLabel:'الولاية',wilayaPlaceholder:'اختر',communeLabel:'البلدية',communePlaceholder:'اختر البلدية',officeLabel:'مكتب / نقطة التوصيل',officePlaceholder:'اختر المكتب',addressLabel:'العنوان الكامل',addressPlaceholder:'الحي، الشارع، رقم المنزل...',paymentTitle:'الدفع',paymentMethod:'الدفع عند الاستلام',paymentDescription:'تدفع عند استلام طلبك.',submitButton:'تأكيد الطلب',summaryTitle:'طلبك',subtotalLabel:'المجموع الفرعي',shippingLabel:'التوصيل',totalLabel:'المجموع'
+    }:{
+      title:'INFORMATIONS DE LIVRAISON',subtitle:'Choisissez le mode de livraison puis remplissez vos informations.',nameLabel:'Nom et prénom',namePlaceholder:'Ex: Mohamed Ali',phoneLabel:'Numéro de téléphone',phonePlaceholder:'05 / 06 / 07 XX XX XX XX',wilayaLabel:'Wilaya',wilayaPlaceholder:'Choisir',communeLabel:'Commune',communePlaceholder:'Choisir la commune',officeLabel:'Bureau / point de livraison',officePlaceholder:'Choisir le bureau',addressLabel:'Adresse complète',addressPlaceholder:'Cité, rue, numéro...',paymentTitle:'PAIEMENT',paymentMethod:'Paiement à la livraison',paymentDescription:'Vous payez à la réception de votre colis.',submitButton:'CONFIRMER LA COMMANDE',summaryTitle:'VOTRE COMMANDE',subtotalLabel:'Sous-total',shippingLabel:'Livraison',totalLabel:'Total'
+    };
+    var vals=Object.assign({},defs,t||{});
+    document.querySelectorAll('[data-checkout-text]').forEach(function(el){var k=el.getAttribute('data-checkout-text');if(vals[k]!=null&&vals[k]!=='')el.textContent=vals[k];});
+    document.querySelectorAll('[data-checkout-option]').forEach(function(el){var k=el.getAttribute('data-checkout-option');if(vals[k]!=null&&vals[k]!=='')el.textContent=vals[k];});
+    var btn=document.getElementById('submitOrder');if(btn&&vals.submitButton)btn.textContent=vals.submitButton;
+  }catch(e){}
+})();
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const items=getCart();
+ if(!items.length){document.querySelector('.cart-checkout-layout').innerHTML='<div class="empty-cart"><div class="empty-icon">🛒</div><h2>Votre panier est vide</h2><p>Ajoutez un produit depuis la boutique.</p><a class="btn btn-primary" href="boutique.html">VOIR LA BOUTIQUE</a></div>';return;}
+
+
+ const lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+ const cachedAppearance=(()=>{try{return JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};}catch(e){return {};}})();
+ const localizedCache=cachedAppearance?.i18n?.[lang]||{};
+ let appearanceSettings={...cachedAppearance,...localizedCache,deliveryTexts:{...(cachedAppearance.deliveryTexts||{}),...(localizedCache.deliveryTexts||{})},checkoutTexts:{...(cachedAppearance.checkoutTexts||{}),...(localizedCache.checkoutTexts||localizedCache.checkout||{})}};
+ const settings=await window.ArtwearStore.getDeliverySettings();
+ try{ const remote=(await window.ArtwearStore.getStoreSettings())?.appearance||{}; const loc=remote?.i18n?.[lang]||{}; appearanceSettings={...remote,...loc,deliveryTexts:{...(remote.deliveryTexts||{}),...(loc.deliveryTexts||{})},checkoutTexts:{...(remote.checkoutTexts||{}),...(loc.checkoutTexts||loc.checkout||{})}}; }catch(e){}
+ const deliveryTexts={title:String(appearanceSettings.deliveryTexts?.title??(lang==='ar'?'طريقة التوصيل':'MODE DE LIVRAISON')),homeTitle:String(appearanceSettings.deliveryTexts?.homeTitle??(lang==='ar'?'التوصيل إلى المنزل':'Livraison à domicile')),homeText:String(appearanceSettings.deliveryTexts?.homeText??(lang==='ar'?'عنوانك الكامل':'Votre adresse complète')),officeTitle:String(appearanceSettings.deliveryTexts?.officeTitle??(lang==='ar'?'التوصيل إلى المكتب':'Livraison au bureau')),officeText:String(appearanceSettings.deliveryTexts?.officeText??(lang==='ar'?'نقطة / مكتب التوصيل':'Point / bureau de livraison'))};
+ document.querySelectorAll('[data-delivery-text]').forEach(el=>{const k=el.dataset.deliveryText;if(deliveryTexts[k]!=null)el.textContent=deliveryTexts[k];});
+ const checkoutDefaults={title:'INFORMATIONS DE LIVRAISON',subtitle:'Choisissez le mode de livraison puis remplissez vos informations.',nameLabel:'Nom et prénom',namePlaceholder:'Ex: Mohamed Ali',phoneLabel:'Numéro de téléphone',phonePlaceholder:'05 / 06 / 07 XX XX XX XX',wilayaLabel:'Wilaya',wilayaPlaceholder:'Choisir',communeLabel:'Commune',communePlaceholder:'Choisir la commune',officeLabel:'Bureau / point de livraison',officePlaceholder:'Choisir le bureau',addressLabel:'Adresse complète',addressPlaceholder:'Cité, rue, numéro...',paymentTitle:'PAIEMENT',paymentMethod:'Paiement à la livraison',paymentDescription:'Vous payez à la réception de votre colis.',submitButton:'CONFIRMER LA COMMANDE',summaryTitle:'VOTRE COMMANDE',subtotalLabel:'Sous-total',shippingLabel:'Livraison',totalLabel:'Total'};
+ const checkoutTexts={...checkoutDefaults,...(appearanceSettings.checkoutTexts||{})};
+ document.querySelectorAll('[data-checkout-text]').forEach(el=>{const k=el.dataset.checkoutText;if(checkoutTexts[k]!=null)el.textContent=checkoutTexts[k];});
+
+ document.querySelectorAll('[data-checkout-option]').forEach(el=>{const k=el.dataset.checkoutOption;if(checkoutTexts[k]!=null)el.textContent=checkoutTexts[k];});
+ const submitButton=document.getElementById('submitOrder'); if(submitButton)submitButton.textContent=checkoutTexts.submitButton;
+ const iconSettings=appearanceSettings.icons||{}; const dark=document.documentElement.dataset.theme==='dark';
+ const deliveryIcon=(key,fallback)=>{let raw=iconSettings[key];let item=raw&&(raw.light||raw.dark)?raw[dark?'dark':'light']:raw;if(typeof item==='string')item={mode:'emoji',emoji:item};item=item||{};const el=document.querySelector('[data-delivery-icon="'+key.replace('delivery','').toLowerCase()+'"]')||document.querySelector('[data-delivery-icon="'+key+'"]');if(!el)return;if(item.mode==='png'&&item.pngUrl){el.innerHTML='<img class="store-icon-image" alt="" loading="lazy">';el.querySelector('img').src=item.pngUrl;}else{el.textContent=item.emoji||fallback;}};
+ deliveryIcon('deliveryHome','🏠'); deliveryIcon('deliveryOffice','🏢');
+ const wilaya=document.getElementById('wilaya');
+ (settings.wilayas||[]).filter(w=>w.active!==false).forEach(w=>{const o=document.createElement('option');o.value=w.id||w.name;o.textContent=w.name;o.dataset.home=w.homePrice??settings.homePrice??800;o.dataset.office=w.officePrice??settings.officePrice??600;o.dataset.officeName=w.officeName||'';o.dataset.offices=JSON.stringify(w.offices||[]);o.dataset.municipalities=JSON.stringify(w.municipalities||[]);wilaya.appendChild(o);});
+ const commune=document.getElementById('commune');
+ function populateMunicipalities(opt){commune.innerHTML='<option value="">'+checkoutTexts.communePlaceholder+'</option>';let ms=[];try{ms=JSON.parse(opt?.dataset.municipalities||'[]')}catch(e){}ms.forEach(m=>{const el=document.createElement('option');el.value=m;el.textContent=m;commune.appendChild(el);});commune.disabled=!ms.length;if(!ms.length){const el=document.createElement('option');el.value='';el.textContent=checkoutTexts.communePlaceholder;commune.appendChild(el);}}
+ const typeInputs=[...document.querySelectorAll('input[name="deliveryType"]')],officeField=document.getElementById('officeField'),addressField=document.getElementById('addressField'),officeName=document.getElementById('officeName'),officeDetails=document.getElementById('officeDetails');
+ function selectedType(){return document.querySelector('input[name="deliveryType"]:checked').value;}
+ function populateOffices(opt){officeName.innerHTML='<option value="">'+checkoutTexts.officePlaceholder+'</option>';let offices=[];try{offices=JSON.parse(opt?.dataset.offices||'[]')}catch(e){}if(!offices.length&&opt?.dataset.officeName)offices=[{id:'legacy',name:opt.dataset.officeName,address:'',phone:'',price:Number(opt.dataset.office||0),active:true}];offices.filter(o=>o.active!==false).forEach(o=>{const el=document.createElement('option');el.value=o.id||o.name;el.textContent=o.name;el.dataset.name=o.name;el.dataset.address=o.address||'';el.dataset.phone=o.phone||'';el.dataset.price=o.price??opt.dataset.office??settings.officePrice??600;officeName.appendChild(el);});officeDetails.textContent='';if(officeName.options.length===2)officeName.selectedIndex=1;}
+ function updateOfficeDetails(){const o=officeName.selectedOptions[0];officeDetails.textContent=[o?.dataset.address,o?.dataset.phone].filter(Boolean).join(' · ');}
+ function syncTotals(price){const sub=cartSubtotal();document.getElementById('cartSubtotal').textContent=formatDA(sub);document.getElementById('cartShipping').textContent=formatDA(price);document.getElementById('cartTotal').textContent=formatDA(sub+price);}
+ function updateDelivery(){const opt=wilaya.selectedOptions[0];populateMunicipalities(opt);const type=selectedType();populateOffices(opt);const officeOpt=officeName.selectedOptions[0];const price=opt&&opt.value?Number(type==='home'?opt.dataset.home:(officeOpt?.dataset.price||opt.dataset.office)):0;syncTotals(price);officeField.hidden=type!=='office';addressField.hidden=type==='office';document.querySelector('[name="address"]').required=type==='home';officeName.required=type==='office';updateOfficeDetails();}
+ wilaya.onchange=updateDelivery;typeInputs.forEach(x=>x.onchange=updateDelivery);officeName.onchange=()=>{updateOfficeDetails();const opt=wilaya.selectedOptions[0],o=officeName.selectedOptions[0];const price=selectedType()==='office'?Number(o?.dataset.price||opt?.dataset.office||0):Number(opt?.dataset.home||0);syncTotals(price);};
+ syncTotals(0);updateDelivery();
+ const refreshTotalsAfterCart=()=>{const opt=wilaya.selectedOptions[0],o=officeName.selectedOptions[0];const price=opt&&opt.value?(selectedType()==='home'?Number(opt.dataset.home):Number(o?.dataset.price||opt.dataset.office)):0;syncTotals(price);};
+ const originalRender=window.renderCart; window.renderCart=function(){originalRender();refreshTotalsAfterCart();};
+ function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
+function getOrderSuccessTexts(){const lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';try{const a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};const p=a.pagesI18n&&a.pagesI18n[lang]&&a.pagesI18n[lang].orderSuccess;if(p&&p.title)return p;}catch(e){}return lang==='ar'?{title:'تم تأكيد الطلب',orderNumber:'رقم طلبك هو {{orderId}}.',delivery:'التوصيل: {{delivery}} — {{price}}',contact:'سنتواصل معك على الرقم {{phone}}.',homeButton:'العودة إلى الرئيسية'}:{title:'COMMANDE CONFIRMÉE',orderNumber:'Votre numéro de commande est {{orderId}}.',delivery:'Livraison : {{delivery}} — {{price}}',contact:'Nous vous contacterons au {{phone}}.',homeButton:'RETOUR À L’ACCUEIL'};}
+document.getElementById('orderForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),customer=Object.fromEntries(f.entries()),opt=wilaya.selectedOptions[0],type=selectedType(),officeOpt=officeName.selectedOptions[0];if(!opt||!opt.value){alert('اختر الولاية');return;}if(type==='office'&&(!officeOpt||!officeOpt.value)){alert('اختر مكتب التوصيل');return;}const delivery={type,label:type==='home'?deliveryTexts.homeTitle:deliveryTexts.officeTitle,price:Number(type==='home'?opt.dataset.home:(officeOpt?.dataset.price||opt.dataset.office)),officeId:type==='office'?(officeOpt.value||''):'',officeName:type==='office'?(officeOpt.dataset.name||officeOpt.textContent||''):''};const btn=document.getElementById('submitOrder');btn.disabled=true;btn.textContent='ENVOI DE LA COMMANDE...';try{const order=await submitOrder(customer,delivery);localStorage.removeItem(CART_KEY);document.querySelector('.cart-checkout-layout').hidden=true;document.getElementById('orderSuccess').hidden=false;const success=getOrderSuccessTexts();const rep=(v,key)=>String(v||'').replaceAll('{{'+key+'}}',key==='orderId'?String(order.orderId):key==='delivery'?String(delivery.label):key==='price'?formatDA(delivery.price):String(customer.phone||''));document.getElementById('orderSuccess').innerHTML='<div class="success-icon">✓</div><h1>'+escapeHtml(success.title)+'</h1><p>'+escapeHtml(rep(success.orderNumber,'orderId'))+'</p><p>'+escapeHtml(rep(success.delivery,'delivery'))+'</p><p>'+escapeHtml(rep(success.contact,'phone'))+'</p><a class="btn btn-primary" href="index.html">'+escapeHtml(success.homeButton)+'</a>';}catch(err){alert('Erreur : '+err.message);btn.disabled=false;btn.textContent=checkoutTexts.submitButton;}};
+});
+</script>  <script src="icon-mode.js"></script>
+<script src="all-ui-icons-v24.js"></script>
+<script src="search-theme-icons-v25.js"></script>
+<script src="theme-light-dark-icons-v27.js"></script>
+<script src="categories-management-v29.js"></script>
+<script src="commandes-status-filter-v39.js"></script>
+<script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
+</body></html>

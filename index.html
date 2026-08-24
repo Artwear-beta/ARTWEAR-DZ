@@ -92,6 +92,7 @@ html[data-artwear-i18n-pending="1"] body{visibility:hidden}
       </div>
     </section>
     <script>
+    // HERO PRELOAD: apply the last saved Admin Hero text immediately, before the rest of the page renders.
     (function(){
       try{
         var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};

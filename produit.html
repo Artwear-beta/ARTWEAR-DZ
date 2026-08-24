@@ -1,0 +1,91 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Produit — ARTWEAR DZ</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/functional.css">
+  <style>
+.appearance-pending .site-header .logo{visibility:hidden}
+.site-header .logo{min-width:210px;min-height:48px;display:flex;align-items:center}
+.site-header .logo .store-logo-image{visibility:hidden;height:48px;width:auto;max-width:220px;object-fit:contain;display:block}
+.site-header .logo.logo-ready{visibility:visible}
+.site-header .logo.logo-ready .store-logo-image{visibility:visible}
+</style>
+<script>
+(function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
+</script><link rel="stylesheet" href="css/responsive.css">  <link rel="stylesheet" href="icon-mode.css">
+<link rel="stylesheet" href="all-ui-icons-v24.css">
+<link rel="stylesheet" href="search-theme-icons-v25.css">
+<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
+<script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
+<style id="artwear-i18n-boot-style">
+html[data-artwear-i18n-pending="1"] body{visibility:hidden}
+</style>
+<script>
+(function(){
+  try{
+    var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-artwear-i18n-pending','1');
+    setTimeout(function(){document.documentElement.removeAttribute('data-artwear-i18n-pending');},2500);
+  }catch(e){}
+})();
+</script>
+<style>html:not([data-topbar-ready="1"]) .topbar{visibility:hidden}</style>
+  <link rel="stylesheet" href="page-transition.css">
+</head>
+<body><header class="site-header"><div class="topbar"><span class="topbar-item" data-topbar-item="left">💳 Paiement à la livraison</span><span class="topbar-item" data-topbar-item="right">🚚 Livraison dans les 58 wilayas</span></div><script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');
+    var loc=a&&a.i18n&&a.i18n[lang];
+    var t=(loc&&loc.topbar)|| (a&&a.topbar)||null;
+    var left=t&&t.leftText; var right=t&&t.rightText;
+    var map=null;
+    try{var c=JSON.parse(localStorage.getItem('artwear-store-texts-cache-v2')||'{}');map=c&&c[lang]||null;}catch(e){}
+    if(!left && map) left=map['topbar.payment'];
+    if(!right && map) right=map['topbar.delivery'];
+    document.querySelectorAll('[data-topbar-item="left"]').forEach(function(el){if(left)el.textContent=left; if(t&&t.leftAlign)el.style.textAlign=t.leftAlign;});
+    document.querySelectorAll('[data-topbar-item="right"]').forEach(function(el){if(right)el.textContent=right; if(t&&t.rightAlign)el.style.textAlign=t.rightAlign;});
+    document.documentElement.setAttribute('data-topbar-ready','1');
+  }catch(e){}
+})();
+</script><nav class="navbar container"><a class="logo" href="index.html" aria-label="ARTWEAR DZ"><img class="store-logo-image" alt="" decoding="async"></a><div class="nav-links"><a href="index.html">ACCUEIL</a><a class="active" href="boutique.html">BOUTIQUE</a><a href="about.html">À PROPOS</a><a href="contact.html">CONTACT</a></div><div class="nav-actions"><a href="panier.html" class="cart-link" aria-label="Panier"><span class="store-icon" data-store-icon="cart">🛒</span> <span class="cart-count">0</span></a><button id="themeToggle" class="theme-toggle" type="button" aria-label="Changer de thème">☾</button></div></nav></header>
+<main class="container product-page"><div class="breadcrumbs"><a href="boutique.html">Boutique</a> › <span id="crumbProduct">Produit</span></div><div id="productDetail"></div></main>
+<div id="awImageLightbox" class="aw-image-lightbox" role="dialog" aria-modal="true" aria-label="Agrandir l’image du produit" aria-hidden="true">
+  <button type="button" class="aw-image-lightbox-close" id="awImageLightboxClose" aria-label="Fermer">×</button>
+  <img id="awLightboxImage" src="" alt="">
+  <div id="awLightboxCaption" class="aw-image-lightbox-caption" hidden></div>
+</div>
+<footer id="footer" class="footer"><div class="container footer-inner"><div><strong>ARTWEAR DZ</strong><p>Des t-shirts uniques pour les passionnés.</p></div><div><strong>BOUTIQUE</strong><a href="boutique.html">Tous les produits</a><a href="boutique.html?category=Anime">Anime</a><a href="boutique.html?category=Sport">Sport</a></div><div><strong>INFORMATIONS</strong><a href="about.html">À propos</a><a href="conditions.html">Conditions générales</a></div><div><strong>AIDE</strong><a href="comment-commander.html">Comment commander ?</a><a href="contact.html">Nous contacter</a></div></div><div class="container footer-bottom"><span>© 2026 ARTWEAR DZ. Tous droits réservés.</span><span class="footer-socials"><a href="#" data-social-link="facebook" aria-label="Facebook"><span class="store-icon" data-store-icon="facebook">f</span></a><a href="#" data-social-link="instagram" aria-label="Instagram"><span class="store-icon" data-store-icon="instagram">◎</span></a><a href="#" data-social-link="tiktok" aria-label="TikTok"><span class="store-icon" data-store-icon="tiktok">♪</span></a></span></div></footer>
+<script src="js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase.js"></script><script src="js/supabase-store.js"></script><script src="js/visitor-tracker.js"></script><script src="js/appearance.js"></script>
+<script src="js/utils.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/analytics.js"></script><script src="js/theme.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+  if(window.productsReady) await window.productsReady;
+  const id=new URLSearchParams(location.search).get('id');
+  const p=(window.products||[]).find(x=>String(x.id)===String(id))||(window.products||[])[0];
+  if(!p)return;
+  document.title=p.name+' — ARTWEAR DZ';document.getElementById('crumbProduct').textContent=p.name;
+  const gallery=p.images&&p.images.length?p.images:(p.gallery||[p.image]);const sizes=p.sizes||['S','M','L','XL'];
+  let guides=[];try{const st=await window.ArtwearStore.getStoreSettings();guides=Array.isArray(st?.appearance?.sizeGuides)?st.appearance.sizeGuides:[];}catch(e){}
+  const guide=guides.find(g=>g.id===p.size_guide_id&&g.active!==false);
+  const guideType=String(p.size_guide_type||'tricot').trim().toLowerCase();
+  const showTricot=guideType==='tricot'||guideType==='les_deux'||guideType==='les-deux'||guideType==='both';
+  const showPantalon=guideType==='pantalon'||guideType==='les_deux'||guideType==='les-deux'||guideType==='both';
+  const rows=(arr)=>Array.isArray(arr)?arr.map(r=>`<tr><td>${r?.[0]||''}</td><td>${r?.[1]||''}</td><td>${r?.[2]||''}</td></tr>`).join(''):'';
+  const table=(title,data)=>Array.isArray(data)&&data.length?`<div><h3>${title}</h3><table><thead><tr><th>Taille</th><th>Largeur / Tour</th><th>Longueur</th></tr></thead><tbody>${rows(data)}</tbody></table></div>`:'';
+  const guideCount=(showTricot?1:0)+(showPantalon?1:0);
+  const guideLayout=guideCount===2?'two-guides':'one-guide';
+  const guideHtml=guide?`<div class="size-guide-full"><h2>GUIDE DES TAILLES</h2><div class="size-guide-sections ${guideLayout}">${showTricot?table(guide.tricotName||'TRICOT',guide.tricot):''}${showPantalon?table(guide.pantalonName||'PANTALON',guide.pantalon):''}</div></div>`:'';
+  document.getElementById('productDetail').innerHTML=`<section class="product-detail"><div class="product-gallery"><div class="gallery-layout"><div class="thumbs">${gallery.map((src,i)=>`<button type="button" class="thumb ${i===0?'active':''}" data-src="${src}"><img src="${src}" alt="${p.name} vue ${i+1}"></button>`).join('')}</div><div class="main-product-image product-image-zoomable" role="button" tabindex="0" aria-label="Agrandir l’image"><img id="mainProductImage" src="${gallery[0]}" alt="${p.name}"></div></div></div><div class="product-buy"><span class="eyebrow">${p.category||'ARTWEAR'}</span><h1>${p.name}</h1><div class="product-rating">★★★★★ <span>(24 avis)</span></div><div class="detail-price">${window.formatDA(p.price)}</div><ul class="product-points">${String(p.bio||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean).map(x=>`<li>${x}</li>`).join('')}</ul><label>TAILLE</label><div id="sizes" class="size-selector">${sizes.map(s=>`<button type="button" class="${s==='M'?'selected':''}" data-size="${s}">${s}</button>`).join('')}</div><label>QUANTITÉ</label><div class="quantity"><button type="button" id="minus">−</button><span id="qty">1</span><button type="button" id="plus">+</button></div><button id="add" type="button" class="btn btn-primary full-btn">🛒 ACHETER MAINTENANT</button><a href="panier.html" class="btn btn-outline full-btn">VOIR LE PANIER</a><div class="service-grid"><span>🚚<b>58 wilayas</b><small>Livraison</small></span><span>💳<b>À la livraison</b><small>Paiement</small></span><span>✓<b>DTF Premium</b><small>Qualité</small></span></div></div></section><section class="product-info-section"><div><h2>DESCRIPTION</h2><p>${p.description||''}</p></div>${guideHtml}</section>`; window.ArtwearAppearance?.applyProductServices?.((await window.ArtwearStore.getStoreSettings())?.appearance?.productServices||[]);
+  let size=sizes.includes('M')?'M':sizes[0],qty=1;document.querySelectorAll('#sizes button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#sizes button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');size=b.dataset.size;});document.querySelectorAll('.thumb').forEach(b=>b.onclick=()=>{document.querySelectorAll('.thumb').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('mainProductImage').src=b.dataset.src;});
+  const zoomBox=document.querySelector('.main-product-image');const lightbox=document.getElementById('awImageLightbox');const lightboxImg=document.getElementById('awLightboxImage');const lightboxCaption=document.getElementById('awLightboxCaption');const closeLightbox=()=>{lightbox.classList.remove('is-open');lightbox.setAttribute('aria-hidden','true');document.body.classList.remove('aw-lightbox-open');};const openLightbox=()=>{const img=document.getElementById('mainProductImage');if(!img)return;lightboxImg.src=img.currentSrc||img.src;lightboxImg.alt=img.alt||p.name;lightboxCaption.textContent=img.alt||p.name;lightboxCaption.hidden=false;lightbox.classList.add('is-open');lightbox.setAttribute('aria-hidden','false');document.body.classList.add('aw-lightbox-open');};if(zoomBox){zoomBox.addEventListener('click',openLightbox);zoomBox.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLightbox();}});}document.getElementById('awImageLightboxClose')?.addEventListener('click',closeLightbox);lightbox?.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lightbox.classList.contains('is-open'))closeLightbox();});document.getElementById('minus').onclick=()=>{qty=Math.max(1,qty-1);document.getElementById('qty').textContent=qty;};document.getElementById('plus').onclick=()=>{qty++;document.getElementById('qty').textContent=qty;};document.getElementById('add').onclick=()=>{if(window.addToCart(p,size,qty)){const b=document.getElementById('add');b.textContent='✓ AJOUTÉ AU PANIER';location.href='panier.html';}};
+  if(window.ArtwearAnalytics&&typeof ArtwearAnalytics.viewContent==='function')ArtwearAnalytics.viewContent(p);
+});
+</script>  <script src="icon-mode.js"></script>
+<script src="all-ui-icons-v24.js"></script>
+<script src="search-theme-icons-v25.js"></script>
+<script src="theme-light-dark-icons-v27.js"></script>
+<script src="categories-management-v29.js"></script>
+<script src="commandes-status-filter-v39.js"></script>
+<script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
+</body></html>

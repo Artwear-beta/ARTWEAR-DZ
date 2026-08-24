@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head><script>document.documentElement.dir=localStorage.getItem('artwear-language')==='ar'?'rtl':'ltr';document.documentElement.lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTWEAR DZ</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/functional.css">
+<link rel="stylesheet" href="icon-mode.css">
+<link rel="stylesheet" href="all-ui-icons-v24.css">
+<link rel="stylesheet" href="search-theme-icons-v25.css">
+<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
+<style>
+.appearance-pending .site-header .logo{visibility:hidden}
+.site-header .logo{min-width:210px;min-height:48px;display:flex;align-items:center}
+.site-header .logo .store-logo-image{visibility:hidden;height:48px;width:auto;max-width:220px;object-fit:contain;display:block}
+.site-header .logo.logo-ready{visibility:visible}
+.site-header .logo.logo-ready .store-logo-image{visibility:visible}
+</style>
+<script>
+(function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
+</script>
+<script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
+<style id="artwear-i18n-boot-style">
+html[data-artwear-i18n-pending="1"] body{visibility:hidden}
+</style>
+<script>
+(function(){
+  try{
+    var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-artwear-i18n-pending','1');
+    setTimeout(function(){document.documentElement.removeAttribute('data-artwear-i18n-pending');},2500);
+  }catch(e){}
+})();
+</script>
+<style>html:not([data-topbar-ready="1"]) .topbar{visibility:hidden}</style>
+  <link rel="stylesheet" href="page-transition.css">
+</head>
+<body>
+<header class="site-header"><div class="topbar"><span class="topbar-item" data-topbar-item="left">💳 Paiement à la livraison</span><span class="topbar-item" data-topbar-item="right">🚚 Livraison dans les 58 wilayas</span></div><script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');
+    var loc=a&&a.i18n&&a.i18n[lang];
+    var t=(loc&&loc.topbar)|| (a&&a.topbar)||null;
+    var left=t&&t.leftText; var right=t&&t.rightText;
+    var map=null;
+    try{var c=JSON.parse(localStorage.getItem('artwear-store-texts-cache-v2')||'{}');map=c&&c[lang]||null;}catch(e){}
+    if(!left && map) left=map['topbar.payment'];
+    if(!right && map) right=map['topbar.delivery'];
+    document.querySelectorAll('[data-topbar-item="left"]').forEach(function(el){if(left)el.textContent=left; if(t&&t.leftAlign)el.style.textAlign=t.leftAlign;});
+    document.querySelectorAll('[data-topbar-item="right"]').forEach(function(el){if(right)el.textContent=right; if(t&&t.rightAlign)el.style.textAlign=t.rightAlign;});
+    document.documentElement.setAttribute('data-topbar-ready','1');
+  }catch(e){}
+})();
+</script><nav class="navbar container"><a class="logo" href="index.html" aria-label="ARTWEAR DZ"><img class="store-logo-image" alt="" decoding="async"></a><div class="nav-links"><a href="index.html">ACCUEIL</a><a href="boutique.html">BOUTIQUE</a><a data-page-nav="about" href="about.html">À PROPOS</a><a data-page-nav="contact" href="contact.html">CONTACT</a></div><div class="nav-actions"><button aria-label="Recherche" class="search-toggle" data-store-icon="search">⌕</button><a href="panier.html" aria-label="Panier" class="cart-link"><span class="store-icon" data-store-icon="cart">🛒</span><span class="cart-count">0</span></a><button id="themeToggle" class="theme-toggle" data-store-icon="theme" aria-label="Changer de thème">☾</button></div></nav></header>
+<main class="container info-page" id="aboutPage"><section class="info-hero"><p class="eyebrow" data-page="about.eyebrow">NOTRE HISTOIRE</p><h1 data-page="about.title">À PROPOS D’ARTWEAR DZ</h1><p class="lead" data-page="about.intro"></p></section><div class="info-grid"><article class="info-card"><p class="eyebrow">STORY</p><h2 data-page="about.storyTitle">Notre histoire</h2><p data-page="about.storyText"></p></article><article class="info-card"><p class="eyebrow">MISSION</p><h2 data-page="about.missionTitle">Notre mission</h2><p data-page="about.missionText"></p></article></div><section style="margin-top:42px"><div class="section-title"><p class="eyebrow">NOS VALEURS</p><h2>CE QUI NOUS ANIME</h2></div><div class="value-grid"><article class="value-card"><span class="value-number">01</span><h3 data-page="about.values.0.title"></h3><p data-page="about.values.0.text"></p></article><article class="value-card"><span class="value-number">02</span><h3 data-page="about.values.1.title"></h3><p data-page="about.values.1.text"></p></article><article class="value-card"><span class="value-number">03</span><h3 data-page="about.values.2.title"></h3><p data-page="about.values.2.text"></p></article></div></section><div class="info-cta"><a class="btn btn-primary" id="aboutCta" href="boutique.html"></a></div></main>
+<footer id="footer" class="footer"><div class="container footer-inner"><div><strong>ARTWEAR DZ</strong><p>Des t-shirts uniques pour les passionnés.</p></div><div><strong>BOUTIQUE</strong><a href="boutique.html">Tous les produits</a><a href="boutique.html?category=Anime">Anime</a><a href="boutique.html?category=Sport">Sport</a></div><div><strong>INFORMATIONS</strong><a href="about.html">À propos</a><a href="conditions.html">Conditions générales</a></div><div><strong>AIDE</strong><a href="comment-commander.html">Comment commander ?</a><a href="contact.html">Nous contacter</a></div></div><div class="container footer-bottom"><span>© 2026 ARTWEAR DZ. Tous droits réservés.</span><span class="footer-socials"><a href="#" data-social-link="facebook" aria-label="Facebook"><span class="store-icon" data-store-icon="facebook">f</span></a><a href="#" data-social-link="instagram" aria-label="Instagram"><span class="store-icon" data-store-icon="instagram">◎</span></a><a href="#" data-social-link="tiktok" aria-label="TikTok"><span class="store-icon" data-store-icon="tiktok">♪</span></a></span></div></footer>
+<script src="js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase.js"></script><script src="js/supabase-store.js"></script><script src="js/appearance.js"></script><script src="js/theme.js"></script><script src="js/cart.js"></script><script src="js/app.js"></script><script src="icon-mode.js"></script><script src="all-ui-icons-v24.js"></script><script src="search-theme-icons-v25.js"></script><script src="theme-light-dark-icons-v27.js"></script>
+<script>
+(async function(){const defaults={about:{eyebrow:'NOTRE HISTOIRE',title:'À PROPOS D’ARTWEAR DZ',intro:'Une marque pensée pour celles et ceux qui portent leurs passions avec fierté.',storyTitle:'Notre histoire',storyText:'ARTWEAR DZ est une boutique dédiée aux t-shirts qui transforment les passions en style.',missionTitle:'Notre mission',missionText:'Proposer des pièces originales, confortables et accessibles.',values:[{title:'Créativité',text:'Des designs qui permettent à chacun d’affirmer son univers.'},{title:'Qualité',text:'Des tissus premium et une impression DTF soignée.'},{title:'Passion',text:'Une marque créée par des passionnés, pour des passionnés.'}],ctaText:'DÉCOUVRIR LA BOUTIQUE →',ctaLink:'boutique.html'}};function get(o,p){return p.split('.').reduce((x,k)=>x?.[k],o)};try{const st=await window.ArtwearStore.getStoreSettings();const lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';const pages=st.appearance?.pagesI18n||{};const p=(pages[lang]?.about)||st.appearance?.pages?.about||defaults.about;document.querySelectorAll('[data-page]').forEach(el=>{const v=get(p,el.dataset.page.replace(/^about\./,''));if(v!=null)el.textContent=v});document.title=p.title+' — ARTWEAR DZ';const c=document.getElementById('aboutCta');c.textContent=p.ctaText||defaults.about.ctaText;c.href=p.ctaLink||'boutique.html';}catch(e){console.warn(e)}})();
+</script><script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
+</body></html>

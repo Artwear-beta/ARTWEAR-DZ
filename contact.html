@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head><script>document.documentElement.dir=localStorage.getItem('artwear-language')==='ar'?'rtl':'ltr';document.documentElement.lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTWEAR DZ</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/functional.css">
+<link rel="stylesheet" href="icon-mode.css">
+<link rel="stylesheet" href="all-ui-icons-v24.css">
+<link rel="stylesheet" href="search-theme-icons-v25.css">
+<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
+<style>
+.appearance-pending .site-header .logo{visibility:hidden}
+.site-header .logo{min-width:210px;min-height:48px;display:flex;align-items:center}
+.site-header .logo .store-logo-image{visibility:hidden;height:48px;width:auto;max-width:220px;object-fit:contain;display:block}
+.site-header .logo.logo-ready{visibility:visible}
+.site-header .logo.logo-ready .store-logo-image{visibility:visible}
+</style>
+<script>
+(function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
+</script>
+<script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
+<style id="artwear-i18n-boot-style">
+html[data-artwear-i18n-pending="1"] body{visibility:hidden}
+</style>
+<script>
+(function(){
+  try{
+    var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-artwear-i18n-pending','1');
+    setTimeout(function(){document.documentElement.removeAttribute('data-artwear-i18n-pending');},2500);
+  }catch(e){}
+})();
+</script>
+<style>html:not([data-topbar-ready="1"]) .topbar{visibility:hidden}</style>
+  <link rel="stylesheet" href="page-transition.css">
+</head>
+<body>
+<header class="site-header"><div class="topbar"><span class="topbar-item" data-topbar-item="left">💳 Paiement à la livraison</span><span class="topbar-item" data-topbar-item="right">🚚 Livraison dans les 58 wilayas</span></div><script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');
+    var loc=a&&a.i18n&&a.i18n[lang];
+    var t=(loc&&loc.topbar)|| (a&&a.topbar)||null;
+    var left=t&&t.leftText; var right=t&&t.rightText;
+    var map=null;
+    try{var c=JSON.parse(localStorage.getItem('artwear-store-texts-cache-v2')||'{}');map=c&&c[lang]||null;}catch(e){}
+    if(!left && map) left=map['topbar.payment'];
+    if(!right && map) right=map['topbar.delivery'];
+    document.querySelectorAll('[data-topbar-item="left"]').forEach(function(el){if(left)el.textContent=left; if(t&&t.leftAlign)el.style.textAlign=t.leftAlign;});
+    document.querySelectorAll('[data-topbar-item="right"]').forEach(function(el){if(right)el.textContent=right; if(t&&t.rightAlign)el.style.textAlign=t.rightAlign;});
+    document.documentElement.setAttribute('data-topbar-ready','1');
+  }catch(e){}
+})();
+</script><nav class="navbar container"><a class="logo" href="index.html" aria-label="ARTWEAR DZ"><img class="store-logo-image" alt="" decoding="async"></a><div class="nav-links"><a href="index.html">ACCUEIL</a><a href="boutique.html">BOUTIQUE</a><a data-page-nav="about" href="about.html">À PROPOS</a><a data-page-nav="contact" href="contact.html">CONTACT</a></div><div class="nav-actions"><button aria-label="Recherche" class="search-toggle" data-store-icon="search">⌕</button><a href="panier.html" aria-label="Panier" class="cart-link"><span class="store-icon" data-store-icon="cart">🛒</span><span class="cart-count">0</span></a><button id="themeToggle" class="theme-toggle" data-store-icon="theme" aria-label="Changer de thème">☾</button></div></nav></header>
+<main class="container info-page"><section class="info-hero"><p class="eyebrow" data-page="contact.eyebrow">NOUS SOMMES À VOTRE ÉCOUTE</p><h1 data-page="contact.title">CONTACTEZ-NOUS</h1><p class="lead" data-page="contact.intro"></p></section><section class="contact-layout"><aside class="info-card"><p class="eyebrow">CONTACT</p><h2>Parlons de votre projet</h2><div class="contact-list"><div class="contact-item"><div class="contact-icon">✉</div><div><strong>Email</strong><a id="contactEmailLink" href="mailto:"></a></div></div><div class="contact-item"><div class="contact-icon">☎</div><div><strong>Téléphone</strong><span id="contactPhoneText"></span></div></div><div class="contact-item"><div class="contact-icon">⌖</div><div><strong>Adresse</strong><span id="contactAddressText"></span></div></div><div class="contact-item"><div class="contact-icon">◷</div><div><strong>Horaires</strong><span id="contactHoursText"></span></div></div></div><div class="contact-socials"><a id="contactFb" href="#" target="_blank" rel="noopener" aria-label="Facebook">f</a><a id="contactIg" href="#" target="_blank" rel="noopener" aria-label="Instagram">◎</a><a id="contactTk" href="#" target="_blank" rel="noopener" aria-label="TikTok">♪</a></div></aside><section class="info-card"><p class="eyebrow">MESSAGE</p><h2 data-page="contact.formTitle">Envoyez-nous un message</h2><form class="contact-form" id="contactForm"><label>Nom<input id="contactName" required placeholder="Votre nom"></label><label>Email<input id="contactSender" type="email" required placeholder="votre@email.com"></label><label>Message<textarea id="contactMessage" required placeholder="Écrivez votre message..."></textarea></label><button class="btn btn-primary" type="submit" id="contactSubmit"></button><p class="contact-note" id="contactFormNote"></p><div class="contact-success" id="contactSuccess"></div></form></section></section></main>
+<footer id="footer" class="footer"><div class="container footer-inner"><div><strong>ARTWEAR DZ</strong><p>Des t-shirts uniques pour les passionnés.</p></div><div><strong>BOUTIQUE</strong><a href="boutique.html">Tous les produits</a><a href="boutique.html?category=Anime">Anime</a><a href="boutique.html?category=Sport">Sport</a></div><div><strong>INFORMATIONS</strong><a href="about.html">À propos</a><a href="conditions.html">Conditions générales</a></div><div><strong>AIDE</strong><a href="comment-commander.html">Comment commander ?</a><a href="contact.html">Nous contacter</a></div></div><div class="container footer-bottom"><span>© 2026 ARTWEAR DZ. Tous droits réservés.</span><span class="footer-socials"><a href="#" data-social-link="facebook" aria-label="Facebook"><span class="store-icon" data-store-icon="facebook">f</span></a><a href="#" data-social-link="instagram" aria-label="Instagram"><span class="store-icon" data-store-icon="instagram">◎</span></a><a href="#" data-social-link="tiktok" aria-label="TikTok"><span class="store-icon" data-store-icon="tiktok">♪</span></a></span></div></footer>
+<script src="js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase.js"></script><script src="js/supabase-store.js"></script><script src="js/appearance.js"></script><script src="js/theme.js"></script><script src="js/cart.js"></script><script src="js/app.js"></script><script src="icon-mode.js"></script><script src="all-ui-icons-v24.js"></script><script src="search-theme-icons-v25.js"></script><script src="theme-light-dark-icons-v27.js"></script>
+<script>
+(async function(){const d={contact:{eyebrow:'NOUS SOMMES À VOTRE ÉCOUTE',title:'CONTACTEZ-NOUS',intro:'Une question sur un produit, une commande ou la livraison ? Notre équipe est là pour vous répondre.',email:'contact@artwear-dz.com',phone:'+213 XX XX XX XX XX',address:'Algérie',hours:'7j/7 — 09:00 à 21:00',formTitle:'Envoyez-nous un message',formButton:'ENVOYER LE MESSAGE',formNote:'Votre message sera préparé dans votre messagerie afin que nous puissions vous répondre directement.',success:'Merci ! Votre message a été préparé.',facebook:'',instagram:'',tiktok:''}};try{const st=await window.ArtwearStore.getStoreSettings();const lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';const pages=st.appearance?.pagesI18n||{};const p=(pages[lang]?.contact)||st.appearance?.pages?.contact||d.contact;document.querySelectorAll('[data-page]').forEach(el=>{const k=el.dataset.page.replace(/^contact\./,'');if(p[k]!=null)el.textContent=p[k]});document.title=p.title+' — ARTWEAR DZ';const email=document.getElementById('contactEmailLink');email.textContent=p.email||'';email.href=p.email?'mailto:'+p.email:'#';document.getElementById('contactPhoneText').textContent=p.phone||'';document.getElementById('contactAddressText').textContent=p.address||'';document.getElementById('contactHoursText').textContent=p.hours||'';document.getElementById('contactSubmit').textContent=p.formButton||d.contact.formButton;document.getElementById('contactFormNote').textContent=p.formNote||'';const social=[['contactFb',p.facebook],['contactIg',p.instagram],['contactTk',p.tiktok]];social.forEach(([id,u])=>{const a=document.getElementById(id);if(u&&/^https?:\/\//i.test(u)){a.href=u;a.style.display='grid'}else a.style.display='none'});document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('contactName').value.trim(),sender=document.getElementById('contactSender').value.trim(),msg=document.getElementById('contactMessage').value.trim();if(!p.email){alert('Email de contact non configuré.');return}const subject=encodeURIComponent('Contact ARTWEAR DZ — '+name);const body=encodeURIComponent('Nom : '+name+'\nEmail : '+sender+'\n\n'+msg);window.location.href='mailto:'+p.email+'?subject='+subject+'&body='+body;const ok=document.getElementById('contactSuccess');ok.textContent=p.success||d.contact.success;ok.classList.add('show')});}catch(e){console.warn(e)}})();
+</script><script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
+</body></html>
