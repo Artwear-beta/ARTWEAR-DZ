@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ARTWEAR DZ — Wear Your Passion">
+  <title>ARTWEAR DZ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/functional.css">
+  <style>
+.appearance-pending .site-header .logo{visibility:hidden}
+.site-header .logo{min-width:210px;min-height:48px;display:flex;align-items:center}
+.site-header .logo .store-logo-image{visibility:hidden;height:48px;width:auto;max-width:220px;object-fit:contain;display:block}
+.site-header .logo.logo-ready{visibility:visible}
+.site-header .logo.logo-ready .store-logo-image{visibility:visible}
+</style>
+<script>
+(function(){try{document.documentElement.classList.add("appearance-pending");var a=JSON.parse(localStorage.getItem("artwear-appearance-cache")||"null");var t=localStorage.getItem("artwear-theme")||document.documentElement.dataset.theme||"light";var u=a&&(t==="dark"?(a.logoDarkUrl||a.logoUrl||a.logoLightUrl):(a.logoLightUrl||a.logoUrl||a.logoDarkUrl));if(u){var im=document.querySelector(".site-header .logo .store-logo-image");if(im){im.src=u;im.addEventListener("load",function(){document.querySelectorAll(".site-header .logo").forEach(function(x){x.classList.add("logo-ready")});document.documentElement.classList.remove("appearance-pending")},{once:true});}}}catch(e){}})();
+</script>
+  <link rel="stylesheet" href="icon-mode.css">
+<link rel="stylesheet" href="all-ui-icons-v24.css">
+<link rel="stylesheet" href="search-theme-icons-v25.css">
+<link rel="stylesheet" href="theme-light-dark-icons-v27.css">
+<script>(function(){try{var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';var loc=a&&a.i18n&&a.i18n[lang];var raw=loc&&loc.navPositionX!==undefined?loc.navPositionX:(a&&a.navPositionX);var x=Math.max(-180,Math.min(180,Number(raw)||0));document.documentElement.style.setProperty('--aw-nav-x',x+'px');var s=document.createElement('style');s.id='aw-nav-preload';s.textContent='.nav-links{transform:translateX('+x+'px)!important;transition:none!important;}';document.head.appendChild(s);}catch(e){}})();</script>
+<style id="artwear-i18n-boot-style">
+html[data-artwear-i18n-pending="1"] body{visibility:hidden}
+</style>
+<script>
+(function(){
+  try{
+    var l=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-artwear-i18n-pending','1');
+    setTimeout(function(){document.documentElement.removeAttribute('data-artwear-i18n-pending');},2500);
+  }catch(e){}
+})();
+</script>
+<style>html:not([data-topbar-ready="1"]) .topbar{visibility:hidden}</style>
+  <link rel="stylesheet" href="page-transition.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <span class="topbar-item" data-topbar-item="left">💳 Paiement à la livraison</span>
+      <span class="topbar-item" data-topbar-item="right">🚚 Livraison dans les 58 wilayas</span>
+    </div><script>
+(function(){
+  try{
+    var lang=localStorage.getItem('artwear-language')==='ar'?'ar':'fr';
+    var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null');
+    var loc=a&&a.i18n&&a.i18n[lang];
+    var t=(loc&&loc.topbar)|| (a&&a.topbar)||null;
+    var left=t&&t.leftText; var right=t&&t.rightText;
+    var map=null;
+    try{var c=JSON.parse(localStorage.getItem('artwear-store-texts-cache-v2')||'{}');map=c&&c[lang]||null;}catch(e){}
+    if(!left && map) left=map['topbar.payment'];
+    if(!right && map) right=map['topbar.delivery'];
+    document.querySelectorAll('[data-topbar-item="left"]').forEach(function(el){if(left)el.textContent=left; if(t&&t.leftAlign)el.style.textAlign=t.leftAlign;});
+    document.querySelectorAll('[data-topbar-item="right"]').forEach(function(el){if(right)el.textContent=right; if(t&&t.rightAlign)el.style.textAlign=t.rightAlign;});
+    document.documentElement.setAttribute('data-topbar-ready','1');
+  }catch(e){}
+})();
+</script>
+
+    <nav class="navbar container">
+
+      <a class="logo" href="index.html" aria-label="ARTWEAR DZ"><img class="store-logo-image" alt="" decoding="async"></a>
+
+      <div class="nav-links">
+        <a class="active" href="index.html">ACCUEIL</a>
+        <a href="boutique.html">BOUTIQUE</a>
+        <a href="about.html">À PROPOS</a>
+        <a href="contact.html">CONTACT</a>
+      </div>
+
+      <div class="nav-actions">
+        <button aria-label="Recherche" class="search-toggle" data-store-icon="search">⌕</button>
+        <a href="panier.html" aria-label="Panier" class="cart-link"><span class="store-icon" data-store-icon="cart">🛒</span><span class="cart-count">0</span></a>
+        <button id="themeToggle" class="theme-toggle" data-store-icon="theme" aria-label="Changer de thème">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-full-image container">
+      <div class="hero-copy">
+        <p class="eyebrow" data-hero-text="eyebrow">ANIME · SPORT · GAMING · CULTURE</p>
+        <h1 data-hero-text="title">PORTE CE<br>QUE TU<br><em>AIMES</em></h1>
+        <p data-hero-text="description">Des designs uniques pour les passionnés d’anime, de sport, de gaming et de culture.</p>
+        <a class="btn btn-primary" href="boutique.html">DÉCOUVRIR LA BOUTIQUE →</a>
+      </div>
+    </section>
+    <script>
+    (function(){
+      try{
+        var a=JSON.parse(localStorage.getItem('artwear-appearance-cache')||'null')||{};
+        var t=a.heroText||{};
+        var eyebrow=String(t.eyebrow==null?'ANIME · SPORT · GAMING · CULTURE':t.eyebrow);
+        var title=String(t.title==null?'PORTE CE\nQUE TU\nAIMES':t.title);
+        var description=String(t.description==null?'Des designs uniques pour les passionnés d’anime, de sport, de gaming et de culture.':t.description);
+        document.querySelectorAll('[data-hero-text="eyebrow"]').forEach(function(el){el.textContent=eyebrow;});
+        document.querySelectorAll('[data-hero-text="description"]').forEach(function(el){el.textContent=description;});
+        document.querySelectorAll('[data-hero-text="title"]').forEach(function(el){
+          var lines=title.split(/\r?\n/).map(function(x){return x.trim();}).filter(Boolean);
+          el.innerHTML='';
+          lines.forEach(function(line,i){
+            var node=document.createElement(i===lines.length-1?'em':'span');
+            node.textContent=line;
+            el.appendChild(node);
+            if(i<lines.length-1) el.appendChild(document.createElement('br'));
+          });
+        });
+      }catch(e){}
+    })();
+    </script>
+
+    <section class="features container" data-home-features-bar>
+      <article><b class="store-icon" data-feature-icon="1">▣</b><div><strong>IMPRESSION DTF</strong><small>Haute qualité</small></div></article>
+      <article><b class="store-icon" data-feature-icon="2">♢</b><div><strong>TISSUS PREMIUM</strong><small>Confort garanti</small></div></article>
+      <article><b class="store-icon" data-feature-icon="3">▱</b><div><strong>LIVRAISON 58 WILAYAS</strong><small>Paiement à la livraison</small></div></article>
+      <article><b class="store-icon" data-feature-icon="4">◌</b><div><strong>SERVICE CLIENT 7/7</strong><small>Nous sommes là pour vous</small></div></article>
+    </section>
+
+    <section class="collections container" data-home-categories>
+      <div class="section-title row">
+        <div><p class="eyebrow">EXPLORE</p><h2>CHOISIS TA PASSION</h2></div>
+      </div>
+      <div class="collection-grid" aria-label="Catégories" aria-live="polite"></div>
+    </section>
+<section class="container products-preview">
+      <div class="section-title row">
+        <div><p class="eyebrow">BEST SELLERS</p><h2>MEILLEURES VENTES</h2></div>
+        <a href="boutique.html">Voir tout →</a>
+      </div>
+      <div id="featuredProducts" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer"><div class="container footer-inner"><div><strong>ARTWEAR DZ</strong><p>Des t-shirts uniques pour les passionnés.</p></div><div><strong>BOUTIQUE</strong><a href="boutique.html">Tous les produits</a><a href="boutique.html?category=Anime">Anime</a><a href="boutique.html?category=Sport">Sport</a></div><div><strong>INFORMATIONS</strong><a href="about.html">À propos</a><a href="conditions.html">Conditions générales</a></div><div><strong>AIDE</strong><a href="comment-commander.html">Comment commander ?</a><a href="contact.html">Nous contacter</a></div></div><div class="container footer-bottom"><span>© 2026 ARTWEAR DZ. Tous droits réservés.</span><span class="footer-socials"><a href="#" data-social-link="facebook" aria-label="Facebook"><span class="store-icon" data-store-icon="facebook">f</span></a><a href="#" data-social-link="instagram" aria-label="Instagram"><span class="store-icon" data-store-icon="instagram">◎</span></a><a href="#" data-social-link="tiktok" aria-label="TikTok"><span class="store-icon" data-store-icon="tiktok">♪</span></a></span></div></footer>
+
+  <script src="js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase.js"></script><script src="js/supabase-store.js"></script><script src="js/visitor-tracker.js"></script><script src="js/appearance.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/products.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/cart.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/app.js"></script>
+  <script src="icon-mode.js"></script>
+<script src="all-ui-icons-v24.js"></script>
+<script src="search-theme-icons-v25.js"></script>
+<script src="theme-light-dark-icons-v27.js"></script>
+<script src="commandes-status-filter-v39.js"></script>
+<script src="js/store-texts.js?v=1"></script>  <script src="page-transition.js"></script>
+</body>
+</html>
