@@ -1,0 +1,1 @@
+Date | Order ID | Nom | Téléphone | Wilaya | Commune | Adresse | Produits | Sous-total | Livraison | Total | Paiement | Statut

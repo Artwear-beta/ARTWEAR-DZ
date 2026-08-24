@@ -1,0 +1,12 @@
+{
+  "id": 101,
+  "name": "Nom du produit",
+  "category": "Anime",
+  "price": 2200,
+  "description": "Description du produit",
+  "images": ["assets/products/example.jpg"],
+  "sizes": ["S", "M", "L", "XL"],
+  "new": true,
+  "popular": false,
+  "stock": 10
+}
